@@ -1,0 +1,27 @@
+﻿# Ejecutables y binarios compilados
+*.exe
+*.obj
+*.lib
+*.pdb
+*.dll
+*.exp
+
+# Modelo de body tracking y runtime (se descargan con el SDK)
+*.onnx
+onnxruntime*.dll
+
+# Grabaciones y datos generados
+*.mkv
+*.bag
+*.csv
+*.ply
+*.pcd
+
+# Documentacion de terceros (Orbbec / librerias)
+Documentation_FemtoBolt_*.pdf
+KinZ*.pdf
+*pyKinectAzure*.pdf
+
+# Sistema
+Thumbs.db
+desktop.ini
